@@ -1,0 +1,432 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kabar Likupang</title>
+
+<link rel="icon" href="mediazka.png">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f3f5f7;
+    color:#222;
+    padding-bottom:70px;
+}
+
+/* HEADER */
+
+.header{
+    background:#003366;
+    color:white;
+    padding:10px 15px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+
+.header-top{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+}
+
+.nama-media h1{
+    font-size:20px;
+}
+
+.nama-media p{
+    font-size:12px;
+    color:#ddd;
+}
+
+/* BREAKING */
+
+.breaking{
+    background:#d60000;
+    color:white;
+    display:flex;
+    align-items:center;
+    height:35px;
+}
+
+.breaking span{
+    background:#990000;
+    padding:8px 10px;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.breaking marquee{
+    font-size:13px;
+}
+
+/* MENU */
+
+.menu{
+    overflow-x:auto;
+    background:white;
+    white-space:nowrap;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.menu a{
+    display:inline-block;
+    padding:14px;
+    text-decoration:none;
+    color:#003366;
+    font-weight:bold;
+    font-size:14px;
+}
+
+/* SEARCH */
+
+.search{
+    padding:10px;
+    background:white;
+}
+
+.search input{
+    width:100%;
+    padding:12px;
+    border-radius:25px;
+    border:1px solid #ccc;
+}
+
+/* SLIDER */
+
+.slider{
+    overflow:hidden;
+    height:220px;
+}
+
+.slides{
+    display:flex;
+    width:400%;
+    animation:slide 16s infinite;
+}
+
+.slides img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+@keyframes slide{
+    0%,20%{transform:translateX(0);}
+    25%,45%{transform:translateX(-100%);}
+    50%,70%{transform:translateX(-200%);}
+    75%,95%{transform:translateX(-300%);}
+    100%{transform:translateX(0);}
+}
+
+/* CONTAINER */
+
+.container{
+    padding:12px;
+}
+
+.section-title{
+    margin:20px 0;
+    border-left:5px solid #003366;
+    padding-left:10px;
+    font-size:20px;
+    color:#003366;
+}
+
+/* CARD BERITA */
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    margin-bottom:15px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width:100%;
+    height:190px;
+    object-fit:cover;
+}
+
+.content{
+    padding:15px;
+}
+
+.kategori{
+    display:inline-block;
+    background:#003366;
+    color:white;
+    padding:4px 10px;
+    border-radius:20px;
+    font-size:11px;
+}
+
+.content h3{
+    margin:10px 0;
+    font-size:18px;
+}
+
+.meta{
+    font-size:12px;
+    color:#777;
+    margin-bottom:10px;
+}
+
+/* VIDEO */
+
+.video iframe{
+    width:100%;
+    height:220px;
+    border:none;
+    border-radius:15px;
+}
+
+/* BOX */
+
+.box{
+    background:white;
+    border-radius:15px;
+    padding:18px;
+    margin-bottom:15px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* WA */
+
+.wa{
+    position:fixed;
+    left:15px;
+    bottom:80px;
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    text-align:center;
+    line-height:55px;
+    font-size:28px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.3);
+}
+
+/* BOTTOM NAV */
+
+.bottom-nav{
+    position:fixed;
+    bottom:0;
+    left:0;
+    width:100%;
+    height:60px;
+    background:white;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    box-shadow:0 -2px 10px rgba(0,0,0,0.15);
+}
+
+.bottom-nav a{
+    text-decoration:none;
+    color:#003366;
+    font-size:12px;
+    text-align:center;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    color:#666;
+}
+
+@media(min-width:768px){
+
+    .container{
+        max-width:1000px;
+        margin:auto;
+    }
+
+    .card img{
+        height:280px;
+    }
+
+    .video iframe{
+        height:450px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <div class="header-top">
+        <img src="mediazka.png" class="logo">
+        <div class="nama-media">
+            <h1>KABAR LIKUPANG</h1>
+            <p>Media Informasi Aktual dan Terpercaya</p>
+        </div>
+    </div>
+</div>
+
+<div class="breaking">
+    <span>BREAKING</span>
+    <marquee>
+        Selamat datang di Kabar Likupang • Informasi aktual dan terpercaya • Kirim berita ke redaksi melalui WhatsApp
+    </marquee>
+</div>
+
+<div class="menu">
+    <a href="#terkini">Terkini</a>
+    <a href="#hukrim">Hukrim</a>
+    <a href="#pariwisata">Wisata</a>
+    <a href="#komunitas">Komunitas</a>
+    <a href="#video">Video</a>
+    <a href="#redaksi">Redaksi</a>
+</div>
+
+<div class="search">
+    <input type="text" placeholder="Cari berita...">
+</div>
+
+<div class="slider">
+    <div class="slides">
+        <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c">
+        <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e">
+        <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3">
+    </div>
+</div>
+
+<div class="container">
+
+<h2 class="section-title" id="terkini">Update Terkini</h2>
+
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c">
+    <div class="content">
+        <span class="kategori">TERKINI</span>
+        <h3>Judul Berita Utama Hari Ini</h3>
+        <div class="meta">25 Juni 2026 | Redaksi</div>
+        <p>Isi singkat berita utama dapat ditampilkan di sini.</p>
+    </div>
+</div>
+
+<div class="card" id="hukrim">
+    <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f">
+    <div class="content">
+        <span class="kategori">HUKRIM</span>
+        <h3>Informasi Hukum dan Kriminal</h3>
+        <div class="meta">25 Juni 2026 | Redaksi</div>
+        <p>Berita hukum dan kriminal terbaru.</p>
+    </div>
+</div>
+
+<div class="card" id="pariwisata">
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+    <div class="content">
+        <span class="kategori">WISATA</span>
+        <h3>Destinasi Wisata Likupang</h3>
+        <div class="meta">25 Juni 2026 | Redaksi</div>
+        <p>Informasi destinasi wisata terbaru.</p>
+    </div>
+</div>
+
+<div class="card" id="komunitas">
+    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac">
+    <div class="content">
+        <span class="kategori">KOMUNITAS</span>
+        <h3>Kegiatan Komunitas Masyarakat</h3>
+        <div class="meta">25 Juni 2026 | Redaksi</div>
+        <p>Informasi organisasi dan komunitas.</p>
+    </div>
+</div>
+
+<h2 class="section-title" id="video">Video Berita</h2>
+
+<div class="video">
+    <iframe
+        src="https://www.youtube.com/embed/657BmRAuL5Y"
+        allowfullscreen>
+    </iframe>
+</div>
+
+<br>
+
+<h2 class="section-title">Berita Populer</h2>
+
+<div class="box">
+    <ul>
+        <li>Perkembangan pariwisata Likupang.</li>
+        <li>Kegiatan masyarakat terbaru.</li>
+        <li>Program pemerintah daerah.</li>
+        <li>Informasi hukum dan kriminal.</li>
+    </ul>
+</div>
+
+<h2 class="section-title" id="redaksi">Dapur Redaksi</h2>
+
+<div class="box">
+
+<h3>PT. Likupang Mediazka Cyber</h3>
+
+<br>
+
+<p><strong>Nomor Redaksi:</strong> 085189657014</p>
+
+<p><strong>Email:</strong> mediazkacyber@gmail.com</p>
+
+<br>
+
+<p>
+Menjadi media digital terpercaya yang menyajikan informasi aktual, objektif dan edukatif.
+</p>
+
+<br>
+
+<a href="https://wa.me/6285189657014"
+target="_blank">
+Kirim Berita ke Redaksi
+</a>
+
+</div>
+
+<footer>
+© 2026 Kabar Likupang
+</footer>
+
+</div>
+
+<a href="https://wa.me/6285189657014"
+class="wa"
+target="_blank">
+☎
+</a>
+
+<div class="bottom-nav">
+    <a href="#terkini">🏠<br>Home</a>
+    <a href="#video">🎥<br>Video</a>
+    <a href="#pariwisata">🌴<br>Wisata</a>
+    <a href="#redaksi">📞<br>Kontak</a>
+</div>
+
+</body>
+</html>
+```
